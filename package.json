@@ -29,7 +29,7 @@
     "commander": "^15.0.0",
     "fs-extra": "^11.4.0",
     "read-package-up": "^12.0.0",
-    "write-package": "^7.2.0"
+    "write-package": "^8.0.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
